@@ -18,9 +18,3 @@ try {
 } finally {
   await sequelize.close();
 }
-
-/* PS C:\Coding\backend-practice\nodejs-practice\13-sequelize-task-manager> node .\src\create-user.js                               
-Executing (default): INSERT INTO `user` (`id`,`name`,`email`) VALUES (DEFAULT,?,?);
-Added:  { id: 1, name: 'Amit', email: 'amit@example.com' }
-Executing (default): SELECT `id`, `name`, `email` FROM `user` AS `User` WHERE `User`.`email` = 'amit@example.com';
-Found:  { id: 1, name: 'Amit', email: 'amit@example.com' } */
