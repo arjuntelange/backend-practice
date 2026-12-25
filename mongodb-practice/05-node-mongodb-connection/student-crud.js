@@ -28,6 +28,21 @@ async function connect() {
 
     const studentsList = await students.find().toArray();
     console.log("All students:", studentsList);
+
+    const updatedResult = await students.updateOne(
+      {
+        name: "Diya Patil",
+      },
+      {
+        $set: { marks: 84 },
+      },
+    );
+    console.log("Students updated:", updatedResult.modifiedCount);
+
+    const deletedResult = await students.deleteOne({
+      name: "Meera Iyer",
+    });
+    console.log("Students deleted:", deletedResult.deletedCount);
   } catch (error) {
     console.error("MongoDB operation failed:", error.message);
     process.exitCode = 1;
