@@ -15,5 +15,8 @@
   "bugs": {
     "url": "https://github.com/arjuntelange/nodejs-practice/issues"
   },
-  "homepage": "https://github.com/arjuntelange/nodejs-practice#readme"
+  "homepage": "https://github.com/arjuntelange/nodejs-practice#readme",
+  "dependencies": {
+    "mongodb": "^8.0.0"
+  }
 }
