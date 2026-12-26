@@ -17,6 +17,7 @@
   },
   "homepage": "https://github.com/arjuntelange/nodejs-practice#readme",
   "dependencies": {
-    "mongodb": "^8.0.0"
+    "mongodb": "^8.0.0",
+    "mongoose": "^9.13.6"
   }
 }
