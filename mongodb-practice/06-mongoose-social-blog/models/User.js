@@ -16,6 +16,11 @@ const userSchema = new mongoose.Schema(
       lowercase: true,
       trim: true,
     },
+    role: {
+      type: String,
+      enum: ["reader", "author"],
+      default: "reader",
+    },
   },
   {
     timestamps: true,
