@@ -15,20 +15,20 @@ async function createPost() {
       throw new Error("User not found");
     }
 
-    // await Post.insertMany([
-    //   {
-    //     title: "A Quiet Evening in Pune",
-    //     content:
-    //       "I spent the evening watching the sunset over Pune. The calm view helped me slow down and appreciate the little moments.",
-    //     author: user._id,
-    //   },
-    //   {
-    //     title: "Small Steps, Big Dreams",
-    //     content:
-    //       "I’m learning to build things one step at a time. Every small project teaches me something new and brings me closer to my goals.",
-    //     author: user._id,
-    //   },
-    // ]);
+    await Post.insertMany([
+      {
+        title: "A Quiet Evening in Pune",
+        content:
+          "I spent the evening watching the sunset over Pune. The calm view helped me slow down and appreciate the little moments.",
+        author: user._id,
+      },
+      {
+        title: "Small Steps, Big Dreams",
+        content:
+          "I’m learning to build things one step at a time. Every small project teaches me something new and brings me closer to my goals.",
+        author: user._id,
+      },
+    ]);
 
     const populatedPosts = await Post.find({
       author: user._id,
